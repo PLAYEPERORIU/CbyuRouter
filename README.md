@@ -1,2 +1,2 @@
 # CbyuRouter
-CbyuRouter, no a working router.
+CbyuRouter, not a working router.
