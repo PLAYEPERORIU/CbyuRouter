@@ -52,9 +52,8 @@ src/
   main.tsx             React entry point
   styles.css           Design system and responsive layout
   lib/router.ts        Typed model catalog and route selection
-server/                Add your API and provider adapters here
- tests/                Router unit tests
- docs/                 Setup, customization, architecture, API, security, deployment
+tests/                 Router unit tests
+docs/                  Setup, customization, architecture, API, security, deployment
 ```
 
 ## Design principles
