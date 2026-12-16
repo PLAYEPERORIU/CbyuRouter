@@ -17,7 +17,7 @@ CbyuRouter separates a routing decision from a provider call. The browser worksp
 - `src/App.tsx` composes the workspace UI, local playground, and setup guides.
 - `src/styles.css` contains the visual system and responsive layout.
 - `tests/router.test.ts` exercises the router independently from React and network services.
-- `docs/` contains the customization, integration, deployment, and security checklists.
+- `docs/` contains the customization, integration, deployment, and security checklists. The in-app **Guides → Deployment** page summarizes the static build, API boundary, release stages, and launch checks.
 
 ## Intentional boundary
 

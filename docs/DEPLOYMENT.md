@@ -1,6 +1,6 @@
 # Deployment checklist
 
-CbyuRouter builds to static assets with Vite. A production router also needs a backend API and provider adapters; those are not included in this frontend starter.
+CbyuRouter builds to static assets with Vite. A production router also needs a backend API and provider adapters; those are not included in this frontend starter. The app includes an interactive companion at **Guides → Deployment**; this document is the complete release checklist.
 
 ## Build the frontend
 

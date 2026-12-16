@@ -63,4 +63,4 @@ Start with unit tests for routing constraints and classification. Add adapter co
 
 ## 8. Ship a controlled rollout
 
-Use staging credentials and budgets first. Add health checks and dashboards, then roll out gradually with a kill switch or policy rollback. Revisit model metadata whenever provider pricing, versions, or availability changes.
+Use staging credentials and budgets first. Add health checks and dashboards, then roll out gradually with a kill switch or policy rollback. Revisit model metadata whenever provider pricing, versions, or availability changes. For the in-app walkthrough, open **Guides → Deployment**; the full checklist is in [`DEPLOYMENT.md`](DEPLOYMENT.md).

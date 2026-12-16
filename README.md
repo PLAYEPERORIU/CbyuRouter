@@ -1,6 +1,6 @@
 # CbyuRouter
 
-A practical React and TypeScript starter for building your own LLM router. CbyuRouter gives you a clean workspace UI, a small explainable routing core, and a step-by-step path from sample policy to a production-minded integration.
+An open React + TypeScript starter for building explainable LLM routers. Explore a local routing playground, tune policy examples, and follow practical setup and deployment guides.
 
 > The included router is a local demonstration. It does not call model providers. Connect your own server-side adapters before using real models.
 
